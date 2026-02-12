@@ -1,0 +1,20 @@
+=== LOGIN ===
+Invoke-RestMethod -Method POST http://localhost:3000/auth/login
+OUTPUT:
+OTP sent n4gs9d1d
+
+=== VERIFY OTP ===
+Invoke-RestMethod -Method POST http://localhost:3000/auth/verify-otp
+OUTPUT:
+OTP verified
+
+=== TOKEN ===
+Invoke-RestMethod -Method POST http://localhost:3000/auth/token
+OUTPUT:
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+=== PROTECTED ===
+Invoke-RestMethod http://localhost:3000/protected
+OUTPUT:
+Access granted
+success_flag: FLAG-dGVzdEBnbWFpbC5jb21fQ09NUExFVEVEX0FTU0lHTk1FTlQ=
